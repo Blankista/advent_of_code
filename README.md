@@ -1,4 +1,4 @@
-Para compilar el día 1: //
+Para compilar el día 1: 
 
 Para compilar el día 5: g++ dia5.cpp -o dia5.exe y después ./dia5 
 
