@@ -1,0 +1,26 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: [Nombre, Apellidos]
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): (ej. ChatGPT, GitHub Copilot) 
+	
+	Se han utilizado diferentes IAs como chatGPT o claude
+
+
+- Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
+  planteamiento de la solución, generación de código...) 
+
+	Se ha utilizado la IA para el planteamiento de la solución y para parte del código que no hemos sido capaces de hacer o de errores de sintaxis. Además de para plantear 	las diferentes formas de poder hacer un ejercicio.	 
+
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
