@@ -4,6 +4,9 @@ DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL
 ============================================================================ 
 
 Grupo / Integrantes: [Nombre, Apellidos]
+Samuel Belda Montalvà
+Xavi Martos García
+Blanca Martínez González
 
 ¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
 [ ] NO se ha utilizado ninguna herramienta de IA. 
