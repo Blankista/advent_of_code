@@ -13,3 +13,9 @@ Para el día 7 se ha usado una mezcla entre una tabla hash y árboles. Por que a
 
 Motivaciones:
 Se han seleccionado los días 1, 6 y 7 debido a que se utilizan las diversas técnicas propuestas y además los participantes del grupo han sabido identificar y proponer una solución para cada día en especial. 
+
+Dia 1: Vimos que se podría aplicar una tabla hash de manera sencilla y a partir de ahí contar cuantas veces aparece cada número. Pensamos que sería un ejercicio sencillo y fácil de entender para poder hacerlo sin problemas, eso nos motivó a solucionarlo.
+
+Día 6: Vimos rápidamente que como las luces estaban conectadas entre sí se podían usar grafos. Entonces al tener pensada una posible solución de como poder resolver el problema nos vimos motivados a hacerlo. 
+
+Día 7: El ejercicio se explico en clase y al entender perfectamente como funcionaba el ejercicio con los árboles pudimos buscar una forma de resolverlo y eso nos motivó a realizar este ejercicio.
