@@ -1,0 +1,48 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: [Nombre, Apellidos]
+Samuel Belda Montalvà
+Xavi Martos García
+Blanca Martínez González
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): (ej. ChatGPT, GitHub Copilot) 
+	
+	Se han utilizado diferentes IAs como chatGPT,Claude y Gemini
+
+
+- Uso principal: (ej. solución de errores de sintaxis, dudas de estructuras, 
+  planteamiento de la solución, generación de código...) 
+
+Se ha utilizado la IA para el planteamiento de la solución y para parte del código que no hemos sido capaces de hacer o de errores de sintaxis. Además de para plantear las diferentes formas de poder hacer un ejercicio. También se ha utilizado para resolver errores de compilación inciertos, ayudas puntuales en aclaración del funcionamiento de algunas estructuras y de determinadas partes del código que aparentemente no presentaban un problema pero que eran incorrectas.
+
+Algunos prompts utilizados:
+
+-Revisa el código (Se ha utilizado este prompt, con tal de revisar la sintaxis del código. Que no faltará ningún punto y coma, ninguna letra o alguna variable con el nombre mal puesto)
+
+-Cómo lo ejecutó en terminal? (Comprobé el funcionamiento del código a través de la aplicación de codebloks. Pero para ejecutarlo en terminal no entendía bien el funcionamiento)
+
+-Verás tengo que hacer un advent of code de 2026 y para resolver los códigos debo usar estas técnicas: divide y vencerás, programación dinámica, árboles, grafos y tablas hash. Lo que me pasa es que cuando leo los enunciados no sé que tipo de técnica he de usar. Además de que no se como debo de implementar estas técnicas para poder resolver el ejercicio. Si te paso el enlace a advent of code me ayudas a entenderlo todo y a saber identificar que técnica usar?? (Se ha utilizado este prompt para aprender a identificar que técnica se debe usar en cada caso)
+
+-Vale pero verás mi profesor lo ha resuelto y ha dicho que se puede resolver mediante árboles. Sabrías explicarme como hacerlo? (Para ver como hacer un ejercicio con una técnica concreta y entender su funcionamiento con esa técnica)
+
+-Como sabes o como guardas que nodo apunta a cual o depende de cual para hacer el árbol (Para entender como poder hacer el árbol en el código. Al entender mejor como guardar los nodos en el código se entendía mejor como poder realizarlo)
+
+-Vale ahora quiero hacer el dia 6. No me des la solución dime como puedo ir haciéndolo (Para tratar de tener una guía que seguir y poder implementar el código sin tener la solución directamente)
+
+-Una pregunta del dia 6, si yo lo que hago es guardarme un nodo y una lista a los cuales está conectado. Puedo buscar la lista más larga para suponer que el que tenga más conexiones es el que está en el medio o como debería pensar para resolverlo (Duda de como poder resolver un ejercicio, sin embargo no es una opción viable de hacerlo
+
+-Quiero que vuelvas a hacer lo de obtener pero sin modificar nada de la hash que yo te pasé osea no toques nada de la hash solo hazme la función obtener y ya sin mas. Luego que debo modificar de la tabla Hash para poder quitar lo de Dict y demás que como no lo tengo me da error (para tratar de corregir un error en un archivo. Partía de los archivos de practicas y al no usar algunos de ellos en el código me daba error y no sabía como poder cambiarlo para que compilara)
+	 
+
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
